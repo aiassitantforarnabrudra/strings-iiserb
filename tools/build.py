@@ -165,7 +165,7 @@ people_body = """<section class="band">
     <div class="people">
       <div><h3>Faculty</h3><p><a href="https://sites.google.com/view/suvankar-dutta">Suvankar Dutta</a><br><a href="https://sites.google.com/view/nabamita-banerjee/">Nabamita Banerjee</a><br><a href="https://sites.google.com/iiserb.ac.in/rudra/home">Arnab Rudra</a></p></div>
       <div><h3>Regular collaborators</h3><p>From the Department of Mathematics, IISER Bhopal:<br>Ajit Bhand<br>Atreyee Bhattacharyya<br>Dheeraj Kulkarni</p></div>
-      <div><h3>PhD and iPhD students</h3><p>Kushal Chakraborty, Sanhita Parihar, Surajit Biswas, Tabasum Rahnuma, Muktajyoti Saha, Gurmeet, Mahesh KNB, Rahul Shaw, Aakash Kumar</p></div>
+      <div><h3>PhD and iPhD students</h3><p>Kushal Chakraborty, Sanhita Parihar, Surajit Biswas, Tabasum Rahnuma, Muktajyoti Saha, Gurmeet, Rahul Shaw, Aakash Kumar, Biswajit Bhowmick</p></div>
       <div><h3>BS-MS students</h3><p>Suthanth Srinivasan, Suman Debnath</p></div>
     </div>
   </div>
