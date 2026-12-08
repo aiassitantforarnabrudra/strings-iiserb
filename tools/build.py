@@ -127,7 +127,7 @@ home_body = """<section class="band">
       <a class="tile" href="talks.html"><h2>Talks</h2><p>Seminars, journal clubs and lecture series, with time, venue, speaker and agenda.</p><span>See the calendar →</span></a>
       <a class="tile" href="research.html"><h2>Research</h2><p>Asymptotic symmetries and soft theorems, JT gravity, and hydrodynamics.</p><span>Our research →</span></a>
       <a class="tile" href="people.html"><h2>People</h2><p>Current and past members of the group, and our collaborators.</p><span>Meet the group →</span></a>
-      <a class="tile" href="events.html"><h2>Past events</h2><p>The Regional Strings Meet, visits and lecture series hosted by the group.</p><span>Look back →</span></a>
+      <a class="tile" href="events.html"><h2>Past events</h2><p>The Asian Winter School 2026, the Regional Strings Meet, visits and lecture series hosted by the group.</p><span>Look back →</span></a>
       <a class="tile" href="join.html"><h2>Join us</h2><p>BS-MS projects, PhD admissions and postdoctoral positions.</p><span>Opportunities →</span></a>
       <a class="tile" href="group.html"><h2>Members</h2><p>Group calendars for talks, travel and deadlines, and how to use our AI secretary.</p><span>Members' corner →</span></a>
     </div>
@@ -186,6 +186,7 @@ people_body = """<section class="band">
 events_body = """<section class="band">
   <div class="wrap">
     <ul class="events">
+      <li><span class="d">11–20 Jan 2026</span><div><h3><a href="https://aws2025.com">20th Asian Winter School on Strings, Particles and Cosmology</a></h3><p>Hosted at IISER Bhopal with support from the Murty Trust, and organised locally by Nabamita Banerjee, Suvankar Dutta, Arnab Rudra and Rahul Shaw with Raghu Mahajan (ICTS-TIFR). Eight lecture courses on black holes and chaos, holography, scattering amplitudes, cosmological correlators and black hole information, by Simon Caron-Huot, Yiming Chen, Shota Komatsu, Shiraz Minwalla, Enrico Pajer, Shruti Paranjape, Julio Parra-Martinez and Renato Renner. Colloquia by Amol Dighe, Cristhian Garcia-Quintero, Aninda Sinha and Ashoke Sen, plus public talks at IISER Bhopal and the Regional Science Centre, Bhopal.</p></div></li>
       <li><span class="d">18–20 Nov 2022</span><div><h3>Regional Strings Meet, Bhopal</h3><p>Three days of talks and discussion at IISER Bhopal.</p></div></li>
       <li><span class="d">Nov 2022</span><div><h3>Visit of Sudipta Sarkar</h3><p>A week-long visit: two talks on light rings of stationary spacetimes (<a href="https://arxiv.org/abs/2107.07370">arXiv:2107.07370</a>), the colloquium “Towards Relativity: Einstein and His Compass” (4 Nov 2022, 4 pm), and lectures on black hole thermodynamics.</p></div></li>
       <li><span class="d">Lecture series</span><div><h3>Schwinger–Keldysh formalism</h3><p>The path integral on the closed time contour, propagators and the Keldysh basis, and unitary effective field theories.</p></div></li>
