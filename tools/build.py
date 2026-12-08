@@ -166,7 +166,6 @@ people_body = """<section class="band">
       <div><h3>Faculty</h3><p><a href="https://sites.google.com/view/suvankar-dutta">Suvankar Dutta</a><br><a href="https://sites.google.com/view/nabamita-banerjee/">Nabamita Banerjee</a><br><a href="https://sites.google.com/iiserb.ac.in/rudra/home">Arnab Rudra</a></p></div>
       <div><h3>Regular collaborators</h3><p>From the Department of Mathematics, IISER Bhopal:<br>Ajit Bhand<br>Atreyee Bhattacharyya<br>Dheeraj Kulkarni</p></div>
       <div><h3>PhD and iPhD students</h3><p>Rahul Shaw, Aakash Kumar, Biswajit Bhowmick</p></div>
-      <div><h3>BS-MS students</h3><p>Suthanth Srinivasan, Suman Debnath</p></div>
     </div>
   </div>
 </section>
@@ -177,7 +176,7 @@ people_body = """<section class="band">
       <div><h3>Adjunct faculty</h3><p><a href="https://www.hri.res.in/~sen/">Ashoke Sen</a><br>ICTS Bengaluru; adjunct to Physics, IISER Bhopal</p></div>
       <div><h3>Postdocs</h3><p>Arnab Priya Saha, Sudip Karan, Parikhit Dutta, Subhash Mahapatra, Dibakar Roychoudhury, Debanshu Mukherjee, Taniya Mandal, Arpita Mitra, Sourav Ballav</p></div>
       <div><h3>PhD and iPhD students</h3><p>Kushal Chakraborty, Sanhita Parihar, Surajit Biswas, Tabasum Rahnuma, Muktajyoti Saha, Gurmeet, Arghya Chattapadhyay (MITP, South Africa), Neetu, Arindam Bhattacharjee</p></div>
-      <div><h3>BS-MS students</h3><p>Akas Jain, Rahul, Charubala, Sachin, HareKrishna, Saurish Khandelwal, Parita Shah, Subhajit Dandapat, Aadarsh Sing, Utkarsh Tripathy, Akshay Bhagade, Kumar Tanay, Mahesh KNB, Sarvesh Upadhyay, Shreyansh Agarwal, Aditya Ojha, Amey Yeole, Gurleen Nanda, Rajeev Ranjan, Amogh Desai, Ahaskar Karde, Vinay Patil, Arindam Tarafdar, Soumyajit Chatterjee</p></div>
+      <div><h3>BS-MS students</h3><p>Suthanth Srinivasan, Suman Debnath, Akas Jain, Rahul, Charubala, Sachin, HareKrishna, Saurish Khandelwal, Parita Shah, Subhajit Dandapat, Aadarsh Sing, Utkarsh Tripathy, Akshay Bhagade, Kumar Tanay, Mahesh KNB, Sarvesh Upadhyay, Shreyansh Agarwal, Aditya Ojha, Amey Yeole, Gurleen Nanda, Rajeev Ranjan, Amogh Desai, Ahaskar Karde, Vinay Patil, Arindam Tarafdar, Soumyajit Chatterjee</p></div>
       <div><h3>Visitors</h3><p>Chandan Jana (October 2021 – January 2022)</p></div>
     </div>
   </div>
