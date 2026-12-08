@@ -126,7 +126,7 @@ home_body = """<section class="band">
     <div class="grid tiles">
       <a class="tile" href="talks.html"><h2>Talks</h2><p>Seminars, journal clubs and lecture series, with time, venue, speaker and agenda.</p><span>See the calendar →</span></a>
       <a class="tile" href="research.html"><h2>Research</h2><p>Asymptotic symmetries and soft theorems, JT gravity, and hydrodynamics.</p><span>Our research →</span></a>
-      <a class="tile" href="people.html"><h2>People</h2><p>Faculty, postdocs and students of the group, and our collaborators.</p><span>Meet the group →</span></a>
+      <a class="tile" href="people.html"><h2>People</h2><p>Current and past members of the group, and our collaborators.</p><span>Meet the group →</span></a>
       <a class="tile" href="events.html"><h2>Past events</h2><p>The Regional Strings Meet, visits and lecture series hosted by the group.</p><span>Look back →</span></a>
       <a class="tile" href="join.html"><h2>Join us</h2><p>BS-MS projects, PhD admissions and postdoctoral positions.</p><span>Opportunities →</span></a>
       <a class="tile" href="group.html"><h2>Members</h2><p>Group calendars for talks, travel and deadlines, and how to use our AI secretary.</p><span>Members' corner →</span></a>
@@ -161,13 +161,12 @@ research_body = """<section class="band">
 # ---------- People ----------
 people_body = """<section class="band">
   <div class="wrap">
+    <h2 class="sec">Current members</h2>
     <div class="people">
-      <div><h2>Faculty</h2><p><a href="https://sites.google.com/view/suvankar-dutta">Suvankar Dutta</a><br><a href="https://sites.google.com/view/nabamita-banerjee/">Nabamita Banerjee</a><br><a href="https://sites.google.com/iiserb.ac.in/rudra/home">Arnab Rudra</a></p></div>
-      <div><h2>Adjunct faculty</h2><p><a href="https://www.hri.res.in/~sen/">Ashoke Sen</a><br>ICTS Bengaluru; adjunct to Physics, IISER Bhopal</p></div>
-      <div><h2>Regular collaborators</h2><p>From the Department of Mathematics, IISER Bhopal:<br>Ajit Bhand<br>Atreyee Bhattacharyya<br>Dheeraj Kulkarni</p></div>
-      <div><h2>Postdocs</h2><p>Arnab Priya Saha<br>Sudip Karan</p></div>
-      <div><h2>PhD and iPhD students</h2><p>Kushal Chakraborty, Sanhita Parihar, Surajit Biswas, Tabasum Rahnuma, Muktajyoti Saha, Gurmeet, Mahesh KNB, Rahul Shaw, Aakash Kumar</p></div>
-      <div><h2>BS-MS students</h2><p>Suthanth Srinivasan, Suman Debnath</p></div>
+      <div><h3>Faculty</h3><p><a href="https://sites.google.com/view/suvankar-dutta">Suvankar Dutta</a><br><a href="https://sites.google.com/view/nabamita-banerjee/">Nabamita Banerjee</a><br><a href="https://sites.google.com/iiserb.ac.in/rudra/home">Arnab Rudra</a></p></div>
+      <div><h3>Regular collaborators</h3><p>From the Department of Mathematics, IISER Bhopal:<br>Ajit Bhand<br>Atreyee Bhattacharyya<br>Dheeraj Kulkarni</p></div>
+      <div><h3>PhD and iPhD students</h3><p>Kushal Chakraborty, Sanhita Parihar, Surajit Biswas, Tabasum Rahnuma, Muktajyoti Saha, Gurmeet, Mahesh KNB, Rahul Shaw, Aakash Kumar</p></div>
+      <div><h3>BS-MS students</h3><p>Suthanth Srinivasan, Suman Debnath</p></div>
     </div>
   </div>
 </section>
@@ -175,7 +174,8 @@ people_body = """<section class="band">
   <div class="wrap">
     <h2 class="sec">Past members</h2>
     <div class="people">
-      <div><h3>Postdocs</h3><p>Parikhit Dutta, Subhash Mahapatra, Dibakar Roychoudhury, Debanshu Mukherjee, Taniya Mandal, Arpita Mitra, Sourav Ballav</p></div>
+      <div><h3>Adjunct faculty</h3><p><a href="https://www.hri.res.in/~sen/">Ashoke Sen</a><br>ICTS Bengaluru; adjunct to Physics, IISER Bhopal</p></div>
+      <div><h3>Postdocs</h3><p>Arnab Priya Saha, Sudip Karan, Parikhit Dutta, Subhash Mahapatra, Dibakar Roychoudhury, Debanshu Mukherjee, Taniya Mandal, Arpita Mitra, Sourav Ballav</p></div>
       <div><h3>PhD and iPhD students</h3><p>Arghya Chattapadhyay (MITP, South Africa), Neetu, Arindam Bhattacharjee</p></div>
       <div><h3>BS-MS students</h3><p>Akas Jain, Rahul, Charubala, Sachin, HareKrishna, Saurish Khandelwal, Parita Shah, Subhajit Dandapat, Aadarsh Sing, Utkarsh Tripathy, Akshay Bhagade, Kumar Tanay, Mahesh KNB, Sarvesh Upadhyay, Shreyansh Agarwal, Aditya Ojha, Amey Yeole, Gurleen Nanda, Rajeev Ranjan, Amogh Desai, Ahaskar Karde, Vinay Patil, Arindam Tarafdar, Soumyajit Chatterjee</p></div>
       <div><h3>Visitors</h3><p>Chandan Jana (October 2021 – January 2022)</p></div>
@@ -275,7 +275,7 @@ PAGES = [
     ("research.html", "Research", "Research directions of the string theory group at IISER Bhopal.",
      title_band("Research", "Three of the directions the group is working on, and who works on them."), research_body),
     ("people.html", "People", "Faculty, postdocs and students of strings@iiserb.",
-     title_band("People", "Faculty, postdocs and students of strings@iiserb, with regular collaborators from the Department of Mathematics, IISER Bhopal."), people_body),
+     title_band("People", "Current and past members of strings@iiserb."), people_body),
     ("events.html", "Past events", "Meetings, visits and lecture series hosted by strings@iiserb.",
      title_band("Past events", "Meetings, visits and lecture series hosted by the group."), events_body),
     ("join.html", "Join us", "Projects, PhD and postdoctoral opportunities with strings@iiserb.",
