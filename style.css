@@ -98,3 +98,8 @@ img{max-width:100%}
 footer{background:var(--slate);color:var(--chalk2);padding:28px 0 36px;font-size:14px;margin-top:0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* How we work */
+.hww{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.hww .num{font-family:Archivo,sans-serif;font-weight:800;color:var(--amber,#e8a33d);margin:0 0 2px;font-size:14px;letter-spacing:.05em}
+.hww h3{margin:0 0 8px}
+.hww ul{margin:0;padding-left:18px}.hww li{margin:4px 0}
