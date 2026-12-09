@@ -26,7 +26,6 @@ TABS = [
     ("people.html", "People"),
     ("events.html", "Past events"),
     ("join.html", "Join us"),
-    ("how-we-work.html", "How we work"),
     ("group.html", "Members"),
 ]
 
@@ -269,13 +268,6 @@ const h=location.hash.slice(1);if(["talks","travel","tasks"].includes(h))show(h)
 }}
 </script>"""
 
-import sys as _sys
-_sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import howwework as HWW
-
-hww_body = f"""<section class="band"><div class="wrap"><div class="grid hww">{HWW.cards(True)}</div>
-<p class="hint" style="margin-top:22px">{HWW.foot(True)}</p></div></section>"""
-
 PAGES = [
     ("index.html", "Home", "The string theory group at IISER Bhopal: people, research, talks and opportunities.", home_head, home_body),
     ("talks.html", "Talks", "Upcoming seminars, journal clubs and lecture series of strings@iiserb.",
@@ -288,8 +280,6 @@ PAGES = [
      title_band("Past events", "Meetings, visits and lecture series hosted by the group."), events_body),
     ("join.html", "Join us", "Projects, PhD and postdoctoral opportunities with strings@iiserb.",
      title_band("Join us", "Students and postdocs interested in string theory, quantum gravity and quantum field theory are welcome to get in touch."), join_body),
-    ("how-we-work.html", "How we work", "How the string theory group at IISER Bhopal works together: meetings, credit, integrity and wellbeing.",
-     title_band("How we work", "A few things we agree on, so everyone knows what to expect."), hww_body),
     ("group.html", "Members", "Group calendars and secretary guide for members of strings@iiserb.", members_head, members_body),
 ]
 
