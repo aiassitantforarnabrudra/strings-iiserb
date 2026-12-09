@@ -5,12 +5,8 @@ import sys, pathlib
 OUT = pathlib.Path(sys.argv[1])
 
 EVT = "363c04dbbf4c733199881d4e6c0885f7e31ead7fd3c9f3cde2c6b68d7d1e187a%40group.calendar.google.com"
-TRV = "3cf472d03f552b172e82a460930ccc85dada90c7b7e0fdf81ebda7619b912982%40group.calendar.google.com"
-TSK = "1a7330f33f5baf6c2c8ef485b05c3db219ba8d3862b452e5c565124f93d7063b%40group.calendar.google.com"
 ADD = {
     "evt": "https://calendar.google.com/calendar/u/0?cid=MzYzYzA0ZGJiZjRjNzMzMTk5ODgxZDRlNmMwODg1ZjdlMzFlYWQ3ZmQzYzlmM2NkZTJjNmI2OGQ3ZDFlMTg3YUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t",
-    "trv": "https://calendar.google.com/calendar/u/0?cid=M2NmNDcyZDAzZjU1MmIxNzJlODJhNDYwOTMwY2NjODVkYWRhOTBjN2I3ZTBmZGY4MWViZGE3NjE5YjkxMjk4MkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t",
-    "tsk": "https://calendar.google.com/calendar/u/0?cid=MWE3MzMwZjMzZjViYWY2YzJjOGVmNDg1YjA1YzNkYjIxOWJhOGQzODYyYjQ1MmU1YzU2NTEyNGY5M2Q3MDYzYkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t",
 }
 
 def embed(src, mode, title, tall=False):
@@ -26,7 +22,6 @@ TABS = [
     ("people.html", "People"),
     ("events.html", "Past events"),
     ("join.html", "Join us"),
-    ("group.html", "Members"),
 ]
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
@@ -129,7 +124,6 @@ home_body = """<section class="band">
       <a class="tile" href="people.html"><h2>People</h2><p>Current and past members of the group, and our collaborators.</p><span>Meet the group →</span></a>
       <a class="tile" href="events.html"><h2>Past events</h2><p>The Asian Winter School 2026, the Regional Strings Meet, visits and lecture series hosted by the group.</p><span>Look back →</span></a>
       <a class="tile" href="join.html"><h2>Join us</h2><p>BS-MS projects, PhD admissions and postdoctoral positions.</p><span>Opportunities →</span></a>
-      <a class="tile" href="group.html"><h2>Members</h2><p>Group calendars for talks, travel and deadlines, and how to use our AI secretary.</p><span>Members' corner →</span></a>
     </div>
   </div>
 </section>"""
@@ -165,7 +159,7 @@ people_body = """<section class="band">
     <div class="people">
       <div><h3>Faculty</h3><p><a href="https://sites.google.com/view/suvankar-dutta">Suvankar Dutta</a><br><a href="https://sites.google.com/view/nabamita-banerjee/">Nabamita Banerjee</a><br><a href="https://sites.google.com/iiserb.ac.in/rudra/home">Arnab Rudra</a></p></div>
       <div><h3>Regular collaborators</h3><p>From the Department of Mathematics, IISER Bhopal:<br>Ajit Bhand<br>Atreyee Bhattacharyya<br>Dheeraj Kulkarni</p></div>
-      <div><h3>PhD and iPhD students</h3><p>Rahul Shaw, Aakash Kumar, Biswajit Bhowmick</p></div>
+      <div><h3>Students</h3><p>Rahul Shaw, Aakash Kumar, Biswajit Bhowmick, Prachiti Prasad Athalye, Nihit Agarwal, Chiranjeeb Mahato</p></div>
     </div>
   </div>
 </section>
@@ -207,67 +201,6 @@ join_body = """<section class="band">
   </div>
 </section>"""
 
-# ---------- Members ----------
-members_head = f"""<section class="pagehead">
-  <div class="wrap">
-    <h1>Members' corner</h1>
-    <p>Talks, travel and deadlines for the group, kept up to date by PointlessClaude, Arnab Rudra's AI secretary. Travel and deadlines show only to members the calendars are shared with.</p>
-    <div class="subtabs" role="tablist" aria-label="Calendars">
-      <button role="tab" id="t-talks" aria-selected="true" aria-controls="p-talks">Talks &amp; journal clubs</button>
-      <button role="tab" id="t-travel" aria-selected="false" aria-controls="p-travel">Who's away</button>
-      <button role="tab" id="t-tasks" aria-selected="false" aria-controls="p-tasks">Deadlines</button>
-    </div>
-  </div>
-</section>"""
-members_body = f"""<main class="wrap">
-  <div role="tabpanel" id="p-talks" aria-labelledby="t-talks">
-    <div class="calhead"><div><h2>Talks &amp; journal clubs</h2><p>Time, venue, speaker and agenda for every talk.</p></div>
-    <a class="add" href="{ADD['evt']}">Add to my Google Calendar</a></div>
-    {embed(EVT, "AGENDA", "Talks and journal clubs calendar")}
-  </div>
-  <div role="tabpanel" id="p-travel" aria-labelledby="t-travel" hidden>
-    <div class="calhead"><div><h2>Who's away</h2><p>Travel and time away from IISER Bhopal.</p></div>
-    <a class="add" href="{ADD['trv']}">Add to my Google Calendar</a></div>
-    {embed(TRV, "MONTH", "Travel calendar")}
-  </div>
-  <div role="tabpanel" id="p-tasks" aria-labelledby="t-tasks" hidden>
-    <div class="calhead"><div><h2>Deadlines</h2><p>Open tasks sit on their due date.</p></div>
-    <a class="add" href="{ADD['tsk']}">Add to my Google Calendar</a></div>
-    {embed(TSK, "AGENDA", "Deadlines calendar")}
-  </div>
-  <p class="hint">Calendar empty or asking you to sign in? Sign in to Google with the account the calendar is shared with, or use "Add to my Google Calendar" and click "Request access".</p>
-</main>
-
-<section class="band alt" style="margin-top:40px">
-  <div class="wrap">
-    <h2 class="sec">How to use PointlessClaude</h2>
-    <p class="lede">Write to <span class="mail">aiassitantforarnabrudra [at] gmail [dot] com</span>. Every email from the secretary is signed PointlessClaude and sent under Arnab Rudra's supervision. For anything the whole group should see, use <a href="mailto:strings_iiserb@googlegroups.com">strings_iiserb@googlegroups.com</a>.</p>
-    <div class="grid">
-      <div class="card"><h3>Travelling?</h3><p>Email your name, destination, dates and purpose. It goes on the travel calendar within a day, and you get a confirmation.</p></div>
-      <div class="card"><h3>Got a task?</h3><ul><li>Arnab assigns it; you get an email and a calendar invite.</li><li>A reminder arrives two days before it's due.</li><li>Reply "done" in the same thread and it's ticked off.</li></ul></div>
-      <div class="card"><h3>Talks</h3><p>A reminder goes to the group list the day before every talk and again that morning, with the time, venue, speaker and agenda.</p></div>
-      <div class="card"><h3>Monday digest</h3><p>Each Monday morning you get your week on one page: your tasks, the week's talks and who's away.</p></div>
-    </div>
-  </div>
-</section>
-
-<script>
-{{
-const tabs=[...document.querySelectorAll('[role=tab]')];
-function show(id){{
-  tabs.forEach(t=>{{const on=t.id==="t-"+id;t.setAttribute('aria-selected',on);document.getElementById(t.getAttribute('aria-controls')).hidden=!on}});
-  if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);
-}}
-tabs.forEach(t=>t.addEventListener('click',()=>show(t.id.slice(2))));
-document.querySelector('.subtabs').addEventListener('keydown',e=>{{
-  if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
-  const i=tabs.findIndex(t=>t.getAttribute('aria-selected')==='true');
-  const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();show(n.id.slice(2));
-}});
-const h=location.hash.slice(1);if(["talks","travel","tasks"].includes(h))show(h);
-}}
-</script>"""
-
 PAGES = [
     ("index.html", "Home", "The string theory group at IISER Bhopal: people, research, talks and opportunities.", home_head, home_body),
     ("talks.html", "Talks", "Upcoming seminars, journal clubs and lecture series of strings@iiserb.",
@@ -280,10 +213,8 @@ PAGES = [
      title_band("Past events", "Meetings, visits and lecture series hosted by the group."), events_body),
     ("join.html", "Join us", "Projects, PhD and postdoctoral opportunities with strings@iiserb.",
      title_band("Join us", "Students and postdocs interested in string theory, quantum gravity and quantum field theory are welcome to get in touch."), join_body),
-    ("group.html", "Members", "Group calendars and secretary guide for members of strings@iiserb.", members_head, members_body),
 ]
 
 for fname, title, desc, head, body in PAGES:
-    extra = '<meta name="robots" content="noindex">\n' if fname == "group.html" else ""
-    (OUT / fname).write_text(page(fname, title, desc, head, body, extra))
+    (OUT / fname).write_text(page(fname, title, desc, head, body))
 print("built", len(PAGES), "pages")
