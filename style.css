@@ -98,3 +98,4 @@ img{max-width:100%}
 footer{background:var(--slate);color:var(--chalk2);padding:28px 0 36px;font-size:14px;margin-top:0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.people a.insp{font-weight:500;font-size:12px;letter-spacing:.04em;text-transform:uppercase;opacity:.7;margin-left:6px}
