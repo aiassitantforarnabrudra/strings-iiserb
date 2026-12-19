@@ -122,7 +122,7 @@ home_body = """<section class="band">
       <a class="tile" href="talks.html"><h2>Talks</h2><p>Seminars, journal clubs and lecture series, with time, venue, speaker and agenda.</p><span>See the calendar →</span></a>
       <a class="tile" href="research.html"><h2>Research</h2><p>Asymptotic symmetries and soft theorems, JT gravity, and hydrodynamics.</p><span>Our research →</span></a>
       <a class="tile" href="people.html"><h2>People</h2><p>Current and past members of the group, and our collaborators.</p><span>Meet the group →</span></a>
-      <a class="tile" href="events.html"><h2>Events</h2><p>Schools, meetings, visits and lecture series hosted by the group, including the Asian Winter School 2026.</p><span>See the events →</span></a>
+      <a class="tile" href="events.html"><h2>Events</h2><p>Coming up: lectures by Rajath Radhakrishnan (Oxford) on symmetries and anomalies of quantum lattice models, first week of January. Plus past schools, meetings and visits.</p><span>See the events →</span></a>
       <a class="tile" href="join.html"><h2>Join us</h2><p>BS-MS projects, PhD admissions and postdoctoral positions.</p><span>Opportunities →</span></a>
     </div>
   </div>
@@ -180,7 +180,12 @@ people_body = """<section class="band">
 events_body = """<section class="band">
   <div class="wrap">
     <h2 class="sec">Upcoming events</h2>
-    <p class="muted">None announced yet. Seminars, journal clubs and lectures are on the <a href="talks.html">Talks</a> page.</p>
+    <ul class="events upcoming">
+      <li><span class="d">First week of Jan 2027</span><div><h3>Symmetries and anomalies of quantum lattice models: a lecture series by <a href="https://rajath-radhakrishnan.github.io">Rajath Radhakrishnan</a> (University of Oxford)</h3><p>What are the possible symmetries of a quantum system? In this lecture series, I will explore this question in the context of quantum lattice models, focusing on how locality places strong constraints on their symmetries. After discussing familiar invertible symmetries, I will introduce non-invertible symmetries and explain the constraints they impose on a system's dynamics. The goal is to present recent advances in generalised and non-invertible symmetries in the simplest setting possible.</p>
+        <p class="outline"><b>Lectures:</b> 1. Overview of generalised symmetries. Symmetries and anomalies in quantum mechanics &middot; 2. Symmetries and anomalies of one-dimensional quantum lattice models &middot; 3. Non-invertible symmetries of one-dimensional quantum lattice models &middot; 4. Generalised anomaly and their dynamical consequences</p>
+        <p class="outline">Department of Physics, IISER Bhopal. Dates, times and venue to be announced. <a class="add" href="https://forms.gle/e9TEXwVa885TERv19">Register</a></p></div></li>
+    </ul>
+    <p class="muted">Seminars, journal clubs and lectures are also on the <a href="talks.html">Talks</a> page.</p>
     <h2 class="sec">Past events</h2>
     <ul class="events">
       <li><span class="d">11–20 Jan 2026</span><div><h3><a href="https://aws2025.com">20th Asian Winter School on Strings, Particles and Cosmology</a></h3><p>Hosted at IISER Bhopal with support from the Murty Trust, and organised locally by Nabamita Banerjee, Suvankar Dutta, Arnab Rudra and Rahul Shaw with Raghu Mahajan (ICTS-TIFR). Eight lecture courses on black holes and chaos, holography, scattering amplitudes, cosmological correlators and black hole information, by Simon Caron-Huot, Yiming Chen, Shota Komatsu, Shiraz Minwalla, Enrico Pajer, Shruti Paranjape, Julio Parra-Martinez and Renato Renner. Colloquia by Amol Dighe, Cristhian Garcia-Quintero, Aninda Sinha and Ashoke Sen, plus public talks at IISER Bhopal and the Regional Science Centre, Bhopal.</p></div></li>

@@ -102,3 +102,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
 /* Events page: upcoming then past (19 Dec 2026) */
 .muted{color:var(--mute,#666);margin:0 0 40px}
+.events p.outline{margin-top:8px}
+.events.upcoming{margin-bottom:12px}
+.events.upcoming li{border-top:0;padding-top:0}
+.events.upcoming .d{white-space:normal}
