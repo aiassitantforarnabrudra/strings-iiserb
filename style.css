@@ -99,3 +99,6 @@ footer{background:var(--slate);color:var(--chalk2);padding:28px 0 36px;font-size
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .people a.insp{font-weight:500;font-size:12px;letter-spacing:.04em;text-transform:uppercase;opacity:.7;margin-left:6px}
+
+/* Events page: upcoming then past (19 Dec 2026) */
+.muted{color:var(--mute,#666);margin:0 0 40px}

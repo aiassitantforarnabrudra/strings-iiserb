@@ -20,7 +20,7 @@ TABS = [
     ("talks.html", "Talks"),
     ("research.html", "Research"),
     ("people.html", "People"),
-    ("events.html", "Past events"),
+    ("events.html", "Events"),
     ("join.html", "Join us"),
 ]
 
@@ -122,7 +122,7 @@ home_body = """<section class="band">
       <a class="tile" href="talks.html"><h2>Talks</h2><p>Seminars, journal clubs and lecture series, with time, venue, speaker and agenda.</p><span>See the calendar →</span></a>
       <a class="tile" href="research.html"><h2>Research</h2><p>Asymptotic symmetries and soft theorems, JT gravity, and hydrodynamics.</p><span>Our research →</span></a>
       <a class="tile" href="people.html"><h2>People</h2><p>Current and past members of the group, and our collaborators.</p><span>Meet the group →</span></a>
-      <a class="tile" href="events.html"><h2>Past events</h2><p>The Asian Winter School 2026, the Regional Strings Meet, visits and lecture series hosted by the group.</p><span>Look back →</span></a>
+      <a class="tile" href="events.html"><h2>Events</h2><p>Schools, meetings, visits and lecture series hosted by the group, including the Asian Winter School 2026.</p><span>See the events →</span></a>
       <a class="tile" href="join.html"><h2>Join us</h2><p>BS-MS projects, PhD admissions and postdoctoral positions.</p><span>Opportunities →</span></a>
     </div>
   </div>
@@ -176,9 +176,12 @@ people_body = """<section class="band">
   </div>
 </section>"""
 
-# ---------- Past events ----------
+# ---------- Events (Arnab, 19 Dec 2026: "Events", with Past events under it) ----------
 events_body = """<section class="band">
   <div class="wrap">
+    <h2 class="sec">Upcoming events</h2>
+    <p class="muted">None announced yet. Seminars, journal clubs and lectures are on the <a href="talks.html">Talks</a> page.</p>
+    <h2 class="sec">Past events</h2>
     <ul class="events">
       <li><span class="d">11–20 Jan 2026</span><div><h3><a href="https://aws2025.com">20th Asian Winter School on Strings, Particles and Cosmology</a></h3><p>Hosted at IISER Bhopal with support from the Murty Trust, and organised locally by Nabamita Banerjee, Suvankar Dutta, Arnab Rudra and Rahul Shaw with Raghu Mahajan (ICTS-TIFR). Eight lecture courses on black holes and chaos, holography, scattering amplitudes, cosmological correlators and black hole information, by Simon Caron-Huot, Yiming Chen, Shota Komatsu, Shiraz Minwalla, Enrico Pajer, Shruti Paranjape, Julio Parra-Martinez and Renato Renner. Colloquia by Amol Dighe, Cristhian Garcia-Quintero, Aninda Sinha and Ashoke Sen, plus public talks at IISER Bhopal and the Regional Science Centre, Bhopal.</p></div></li>
       <li><span class="d">18–20 Nov 2022</span><div><h3>Regional Strings Meet, Bhopal</h3><p>Three days of talks and discussion at IISER Bhopal.</p></div></li>
@@ -209,8 +212,8 @@ PAGES = [
      title_band("Research", "Three of the directions the group is working on, and who works on them."), research_body),
     ("people.html", "People", "Faculty, postdocs and students of strings@iiserb.",
      title_band("People", "Current and past members of strings@iiserb."), people_body),
-    ("events.html", "Past events", "Meetings, visits and lecture series hosted by strings@iiserb.",
-     title_band("Past events", "Meetings, visits and lecture series hosted by the group."), events_body),
+    ("events.html", "Events", "Schools, meetings, visits and lecture series hosted by strings@iiserb.",
+     title_band("Events", "Schools, meetings, visits and lecture series hosted by the group."), events_body),
     ("join.html", "Join us", "Projects, PhD and postdoctoral opportunities with strings@iiserb.",
      title_band("Join us", "Students and postdocs interested in string theory, quantum gravity and quantum field theory are welcome to get in touch."), join_body),
 ]
