@@ -107,3 +107,4 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 .events.upcoming li{border-top:0;padding-top:0}
 .events.upcoming .d{white-space:normal}
 .events p.when{color:var(--ink);margin:6px 0 8px}
+.people.stack{grid-template-columns:1fr;gap:28px}
