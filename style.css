@@ -106,3 +106,4 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 .events.upcoming{margin-bottom:12px}
 .events.upcoming li{border-top:0;padding-top:0}
 .events.upcoming .d{white-space:normal}
+.events p.when{color:var(--ink);margin:6px 0 8px}
